@@ -1,13 +1,13 @@
-Build 2026-09-19:
+Build 2026-09-21:
 
 * fix: page redirect issue when get a active call immediate after a call ended - #231
 * fix: at least one queue or out dial group in session config - #230
 
-Build 2026-09-07:
+Build 2026-09-08:
 
 * fix: better handling network reconnection
 
-Build 2026-09-02:
+Build 2026-09-03:
 
 * fix: user keep pending disposition when call failure with poor network
 
