@@ -1,3 +1,7 @@
+Build 2026-01-08:
+
+* fix: can not close agent assist when disposition before call ended
+
 Build 2026-09-21:
 
 * fix: page redirect issue when get a active call immediate after a call ended - #231
