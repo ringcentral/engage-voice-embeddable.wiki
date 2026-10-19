@@ -1,4 +1,9 @@
-Build 2026-01-08:
+Build 2026-10-19:
+
+* feat: add dispostion name value in call logger event (#240)
+* feat: support to transfer to voicemail, and move Stay On Call option to Ask first button. (#241)
+
+Build 2026-10-08:
 
 * fix: can not close agent assist when disposition before call ended
 
