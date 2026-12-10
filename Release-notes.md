@@ -1,6 +1,9 @@
+Build 2026-12-08:
+* fix: wrong timeout countdown for agent away/lunch state
+
 Build 2026-10-19:
 
-* feat: add dispostion name value in call logger event (#240)
+* feat: add disposition name value in call logger event (#240)
 * feat: support to transfer to voicemail, and move Stay On Call option to Ask first button. (#241)
 
 Build 2026-10-08:
